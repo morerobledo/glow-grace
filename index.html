@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8dce8">
+  <meta name="description" content="Glow Grace — maquillaje y skincare para acompañarte todos los días.">
+  <title>Glow Grace | Beauty shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement">UN MIMO PARA TU RUTINA DE BELLEZA ✦ ENVÍOS A TODO EL PAÍS</div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Glow Grace inicio">
+      <span class="brand-mark">G<span>✦</span>G</span>
+      <span class="brand-name">GLOW GRACE<small>BEAUTY STORE</small></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#catalogo">Tienda</a><a href="#categorias">Categorías</a><a href="#nosotros">Sobre Glow Grace</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Buscar">⌕</button>
+      <button class="cart-trigger" id="openCart">Mi carrito <span id="cartCount">0</span></button>
+      <button class="menu-btn" id="menuToggle" aria-label="Abrir menú">☰</button>
+    </div>
+  </header>
+  <div class="mobile-nav" id="mobileNav"><a href="#catalogo">Tienda</a><a href="#categorias">Categorías</a><a href="#nosotros">Sobre Glow Grace</a></div>
+  <section class="hero">
+    <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    <div class="hero-copy">
+      <div class="eyebrow"><span></span> TU BEAUTY MOMENT EMPIEZA ACÁ</div>
+      <h1>Un poquito de<br><em>glow</em>, mucho<br>de vos.</h1>
+      <p>Encontrá esos favoritos que hacen que tu rutina se sienta todavía más especial.</p>
+      <div class="hero-buttons"><a class="btn btn-dark" href="#catalogo">EXPLORAR TIENDA <b>↗</b></a><a class="text-link" href="#categorias">Descubrir categorías <span>→</span></a></div>
+      <div class="hero-note"><span>✦</span> HECHO CON AMOR, PENSADO PARA VOS</div>
+    </div>
+    <div class="hero-art" aria-label="Composición decorativa de belleza">
+      <div class="pink-sun"></div>
+      <div class="floating-star star-a">✦</div><div class="floating-star star-b">✧</div><div class="floating-star star-c">✦</div>
+      <div class="beauty-card card-back"><span>YOUR DAILY<br>DOSE OF GLOW</span><b>GLOW<br>GRACE</b></div>
+      <div class="beauty-bottle"><div class="bottle-cap"></div><div class="bottle-neck"></div><div class="bottle-body"><span>GLOW<br>GRACE</span><small>BEAUTY<br>ELIXIR</small></div></div>
+      <div class="beauty-compact"><div class="compact-shine">✧</div><span>GG</span></div>
+      <div class="hero-sticker">FEEL<br><b>PRETTY</b><br>EVERY DAY ✦</div>
+      <div class="hero-caption">BEAUTY IS<br>YOUR OWN KIND<br>OF MAGIC.</div>
+    </div>
+    <div class="hero-bottom"><span>01 / BEAUTY ESSENTIALS</span><span>SCROLL PARA DESCUBRIR ↓</span></div>
+  </section>
+
+  <section class="ticker" aria-label="Glow Grace"><div>GLOW YOUR WAY <i>✦</i> LITTLE THINGS, BIG GLOW <i>✦</i> BEAUTY IS A FEELING <i>✦</i> GLOW YOUR WAY <i>✦</i> LITTLE THINGS, BIG GLOW <i>✦</i></div></section>
+
+  <section class="categories section-wrap" id="categorias">
+    <div class="section-heading"><div><div class="eyebrow">ENCONTRÁ TUS FAVORITOS</div><h2>¿Qué estás buscando <em>hoy?</em></h2></div><span class="heading-side">UN UNIVERSO DE<br>PEQUEÑOS MIMOS ✦</span></div>
+    <div class="category-grid">
+      <a class="category cat-makeup" href="#catalogo" data-category="Maquillaje"><span class="cat-number">01</span><div class="cat-art"><span class="makeup-lip"></span><span class="makeup-brush"></span></div><div class="cat-label"><span>MAQUILLAJE</span><b>↗</b></div></a>
+      <a class="category cat-skin" href="#catalogo" data-category="Skincare"><span class="cat-number">02</span><div class="cat-art"><span class="skin-jar"></span><span class="skin-drop">✧</span></div><div class="cat-label"><span>SKINCARE</span><b>↗</b></div></a>
+      <a class="category cat-lips" href="#catalogo" data-category="Labios"><span class="cat-number">03</span><div class="cat-art"><span class="lip-gloss"></span><span class="lip-heart">♡</span></div><div class="cat-label"><span>LABIOS</span><b>↗</b></div></a>
+      <a class="category cat-eyes" href="#catalogo" data-category="Ojos y pestañas"><span class="cat-number">04</span><div class="cat-art"><span class="eye-star">✧</span><span class="mascara"></span></div><div class="cat-label"><span>OJOS & PESTAÑAS</span><b>↗</b></div></a>
+    </div>
+  </section>
+
+  <section class="catalog section-wrap" id="catalogo">
+    <div class="section-heading catalog-heading"><div><div class="eyebrow">THE BEAUTY EDIT</div><h2>Pequeños hallazgos,<br><em>grandes favoritos.</em></h2></div><div class="catalog-tools"><label class="search-box" id="searchBox"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar productos..."></label><select id="categoryFilter" aria-label="Filtrar categoría"><option value="Todos">Todas las categorías</option><option>Maquillaje</option><option>Skincare</option><option>Labios</option><option>Ojos y pestañas</option><option>Accesorios</option><option>Perfumes</option></select></div></div>
+    <div class="product-grid" id="productGrid"></div>
+    <div class="empty-note" id="emptyNote"><span>✦</span><h3>Tu próximo favorito está por llegar.</h3><p>Estamos preparando el catálogo. Muy pronto vas a encontrar acá todos los productos de Glow Grace.</p><a href="https://www.instagram.com/glow.grace._/" target="_blank" rel="noreferrer">Mientras tanto, visitanos en Instagram ↗</a></div>
+    <div class="catalog-foot"><span>GLOW GRACE · BEAUTY STORE</span><span>ENCONTRÁ TU PROPIO GLOW ✦</span></div>
+  </section>
+
+  <section class="brand-banner" id="nosotros"><div class="banner-spark">✧</div><div class="eyebrow">A LITTLE REMINDER</div><h2>La belleza no es cambiar.<br>Es <em>sentirte vos.</em></h2><p>En Glow Grace creemos en esos pequeños detalles que te hacen sonreír frente al espejo.</p><a href="https://www.instagram.com/glow.grace._/" target="_blank" rel="noreferrer" class="btn btn-light">SEGUINOS EN INSTAGRAM ↗</a><div class="banner-gg">G<span>✦</span>G</div></section>
+
+  <footer class="footer"><div class="footer-main"><a class="brand footer-brand" href="#"><span class="brand-mark">G<span>✦</span>G</span><span class="brand-name">GLOW GRACE<small>BEAUTY STORE</small></span></a><p>Maquillaje y skincare para acompañarte todos los días. Todos los pedidos son preparados con amor. ♡</p><a class="instagram-link" href="https://www.instagram.com/glow.grace._/" target="_blank" rel="noreferrer">@glow.grace._ ↗</a></div><div class="footer-links"><span>EXPLORÁ</span><a href="#catalogo">Tienda</a><a href="#categorias">Categorías</a><a href="#nosotros">Nuestra esencia</a></div><div class="footer-bottom"><span>© 2026 GLOW GRACE. TODOS LOS DERECHOS RESERVADOS.</span><span>MADE WITH ♡</span></div></footer>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Carrito de compras">
+    <div class="drawer-head"><div><span class="eyebrow">TU SELECCIÓN</span><h3>Mi carrito <em>♡</em></h3></div><button id="closeCart" class="close-btn" aria-label="Cerrar">×</button></div>
+    <div class="cart-items" id="cartItems"><div class="cart-empty">Todavía no agregaste productos.<br><span>¡Hay muchos favoritos esperándote! ✦</span></div></div>
+    <div class="drawer-bottom"><div class="cart-total"><span>TOTAL</span><b id="cartTotal">$0</b></div><p>El pedido se coordina por WhatsApp. Los medios de pago se confirman al finalizar.</p><button class="btn btn-dark checkout-btn" id="checkoutBtn">FINALIZAR PEDIDO <b>↗</b></button></div>
+  </aside>
+  <div class="toast" id="toast">¡Agregado a tu carrito! ♡</div>
+  <script src="script.js"></script>
+</body>
+</html>
